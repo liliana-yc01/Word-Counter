@@ -1,0 +1,3 @@
+C is the foundational programming language known for its efficiency and control, C is the bedrock of operating systems,
+embedded systems, and performance-critical applications. As a compiled language, C offers direct hardware access and
+optimal performance, making it ideal for system programming, game engines, and IoT devices.
